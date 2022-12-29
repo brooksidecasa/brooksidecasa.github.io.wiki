@@ -5,7 +5,7 @@
 
 ## updates
 
-- [[20221228|beginnings]]
+- [[beginnings|20221228]]
 
 ---
 
