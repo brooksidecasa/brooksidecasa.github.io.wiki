@@ -1,5 +1,3 @@
-# projects
-
 ## fence
 
 most of the fence is in good shape, but there are some holes here and there, so corey and autumn will work to mend it rather than replace it entirely. with three dogs, it's imperative the fence is secure for even the smallest of our dogs: an 11 lb. chihuahua mix.
