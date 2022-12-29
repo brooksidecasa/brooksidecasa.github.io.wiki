@@ -1,1 +1,11 @@
-Welcome to the brooksidecasa.github.io wiki!
+---
+title: brookside.casa
+---
+
+## updates
+
+- [[2022-12-28]]
+
+---
+
+this site was inspired by maya's <https://faust.land>, which was itself inspired by <https://fireflysanctuary.today>.
