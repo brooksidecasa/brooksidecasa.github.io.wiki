@@ -1,5 +1,8 @@
 # brookside.casa
 
+- [[about]]
+- [[projects]]
+
 ## updates
 
 - [[2022-12-28]]
