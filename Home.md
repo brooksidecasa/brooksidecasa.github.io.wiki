@@ -1,6 +1,4 @@
----
-title: brookside.casa
----
+# brookside.casa
 
 ## updates
 
