@@ -1,1 +1,1 @@
-- [[home|brookside.casa]]
+- [[brookside.casa|Home]]
